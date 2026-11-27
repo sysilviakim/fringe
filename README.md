@@ -1,1 +1,1 @@
-Replication archive for Kim, Seo-young Silvia. 2025. ["Fundraising on the Fringe: Do Ideologically Extreme Candidates Solicit Small Donations?"](osf.io/preprints/osf/e6ry5) Forthcoming at Research & Politics.
+Replication materials for Kim, Seo-young Silvia. 2025. “Fundraising on the Fringe: Do Ideologically Extreme Candidates Solicit Small Donations?” Research & Politics 12(3): 20531680251362036. doi:[10.1177/20531680251362036](https://doi.org/10.1177/20531680251362036).
